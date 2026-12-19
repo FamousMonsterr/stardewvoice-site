@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/stardew/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/stardewvoice-site/#post-what-we-know-ru",
+   "title": "Что известно о Stardew Valley",
+   "language": "ru",
+   "content_html": "<p>Долина молчит. Тысячи реплик жителей, катсцены, письма и фестивали существуют только в виде текста, на двенадцати официальных языках, и русский среди них. Английский мод Stardew Voices записан живыми актёрами, но в нём звучат только двенадцать персонажей, с которыми можно вступить в брак. Его авторы превратили мод в открытый каркас, который принимает контент-паки на всех двенадцати языках. Полностью озвученного города нет ни на одном языке. Моды в игре поддерживаются официально, они подключаются через SMAPI, античита здесь нет. Аудиомод работает на стороне самого игрока и не ломает кооператив. Поэтому долина стоит в первой волне новых проектов. Аудитория большая и постоянная, тексты уже переведены, а порог входа низкий.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:stardew",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/stardew/page-opened/ru",
    "url": "https://famousmonsterr.github.io/stardewvoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:stardew",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/stardew/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/stardewvoice-site/#post-what-we-know-en",
+   "title": "What we know about Stardew Valley",
+   "language": "en",
+   "content_html": "<p>The valley is silent. Thousands of lines from the townsfolk, cutscenes, letters and festivals exist only as text, in twelve official languages, Russian among them. An English mod, Stardew Voices, is recorded by live actors, but it covers only the twelve characters you can marry. Its authors turned the mod into an open framework that accepts content packs in all twelve languages. Nobody has voiced the whole town in any language. Mods are officially supported: the game takes them through SMAPI, and there is no anti-cheat. An audio mod stays on the player&#x27;s own machine and does not break co-op. That puts the valley in the first wave of new projects. The audience is large and steady, the texts are already translated, and the entry threshold is low.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:stardew",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"
