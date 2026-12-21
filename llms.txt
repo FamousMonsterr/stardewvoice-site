@@ -38,6 +38,30 @@ Status: Wave 1. I don't promise release dates. News appears here and in the feed
 
 ## Common questions
 
+### Is the voice-over free?
+
+Yes. Finished episodes will come out free for everyone. The studio's fundraiser is open on Boosty, and Boosty support gives no closed builds or early access.
+
+### Is this an official voice-over?
+
+No. This is an unofficial fan project made by one person together with an AI agent, not connected with the makers or publishers of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice is synthesized from a written description of a character. No real actor's voice is used or cloned.
+
+### Will it work with SMAPI and co-op?
+
+Yes. The game supports mods officially through SMAPI without anti-cheat. An audio mod stays on the player's own computer and does not break co-op.
+
+### When will it be released?
+
+There is no release date yet. News appears on this page and in the RSS and JSON feeds as soon as work reaches the next milestone.
+
+### Does the mod contain game files?
+
+No. The studio's mods contain no game files and only add voices to your own copy of the game on PC.
+
 ### Does Stardew Valley have voice acting?
 
 No. The villagers talk only in text. The game has 12 official languages, Russian among them. An English fan mod by other authors voices twelve marriage candidates, and nobody has voiced the whole town.
@@ -45,30 +69,6 @@ No. The villagers talk only in text. The game has 12 official languages, Russian
 ### Is there a Russian voice-over mod for Stardew Valley?
 
 Not yet. FamousMonsterr is planning one: Russian voices for all villagers, festivals and letters, in episodes. The other 11 languages follow in parallel. Nothing is recorded or released yet.
-
-### Is the voice-over free?
-
-Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
-
-### Are real actors' voices used?
-
-No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
-
-### Is this an official voice-over?
-
-No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
-
-### When will it be released?
-
-There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
-
-### How can I support it?
-
-With a small donation on Boosty; the fundraiser is already open. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
-
-### How do I follow the project?
-
-Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
 
 ## Pages
 

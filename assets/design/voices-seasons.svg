@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <g stroke="#2c2016" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#f6ead0" stroke="none"/>
+    <path d="M0 364c128-64 268-60 400-8 142-64 274-60 400 2v142H0z" fill="#c7d89d" stroke="#5e3a1e" stroke-width="3"/>
+    <path d="M0 412c168-42 320-38 480 4 118-32 224-30 320-4v88H0z" fill="#8fb36b" stroke="#5e3a1e" stroke-width="3"/>
+
+    <rect x="358" y="346" width="84" height="52" fill="#9e3b28"/>
+    <path d="M350 348l16-24h68l16 24z" fill="#5e3a1e"/>
+    <rect x="386" y="366" width="28" height="32" fill="#f3e5c7" stroke-width="3"/>
+    <path d="M386 366l28 32M414 366l-28 32" stroke="#9e3b28" stroke-width="2.5"/>
+
+    <path d="M126 226c56-12 92 26 142 18 54-8 82-56 132-56s78 48 132 56c50 8 86-30 142-18" fill="none" stroke="#d89624" stroke-width="5" stroke-dasharray="10 10"/>
+
+    <g>
+      <path d="M62 114h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-58l-20 22v-22H62a16 16 0 0 1-16-16v-94a16 16 0 0 1 16-16z" fill="#e6f2dc"/>
+      <rect x="46" y="114" width="144" height="12" rx="4" fill="#52853c" stroke="none"/>
+      <path d="M62 114h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-58l-20 22v-22H62a16 16 0 0 1-16-16v-94a16 16 0 0 1 16-16z" fill="none"/>
+      <path d="M118 214v-52M118 190c-22-4-32-18-28-36 22 0 32 14 28 36zM118 184c22-4 32-18 28-36-22 0-32 14-28 36z" fill="#52853c"/>
+    </g>
+
+    <g>
+      <path d="M248 64h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-48l-16 24-16-24h-32a16 16 0 0 1-16-16V80a16 16 0 0 1 16-16z" fill="#fbf0cf"/>
+      <rect x="232" y="64" width="144" height="12" rx="4" fill="#cf8e1d" stroke="none"/>
+      <path d="M248 64h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-48l-16 24-16-24h-32a16 16 0 0 1-16-16V80a16 16 0 0 1 16-16z" fill="none"/>
+      <path d="M268 124v26M286 106v52M304 94v76M322 110v44M340 120v30" fill="none" stroke="#9e3b28" stroke-width="6"/>
+    </g>
+
+    <g>
+      <path d="M440 114h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-32l-16 24-16-24h-48a16 16 0 0 1-16-16v-94a16 16 0 0 1 16-16z" fill="#fae4d8"/>
+      <rect x="424" y="114" width="144" height="12" rx="4" fill="#b8522e" stroke="none"/>
+      <path d="M440 114h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-32l-16 24-16-24h-48a16 16 0 0 1-16-16v-94a16 16 0 0 1 16-16z" fill="none"/>
+      <path d="M442 152h108" fill="none" stroke="#5e3a1e" stroke-width="3"/>
+      <polygon points="452,152 478,152 465,182" fill="#d89624" stroke-width="3"/>
+      <polygon points="484,152 510,152 497,182" fill="#9e3b28" stroke-width="3"/>
+      <polygon points="516,152 542,152 529,182" fill="#52853c" stroke-width="3"/>
+      <path d="M468 212c16-18 42-18 58 0-16 12-42 12-58 0z" fill="#b8522e" stroke-width="3"/>
+    </g>
+
+    <g>
+      <path d="M626 70h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-48l20 24-44-24h-40a16 16 0 0 1-16-16V86a16 16 0 0 1 16-16z" fill="#e1edf4"/>
+      <rect x="610" y="70" width="144" height="12" rx="4" fill="#46718c" stroke="none"/>
+      <path d="M626 70h112a16 16 0 0 1 16 16v94a16 16 0 0 1-16 16h-48l20 24-44-24h-40a16 16 0 0 1-16-16V86a16 16 0 0 1 16-16z" fill="none"/>
+      <rect x="644" y="116" width="76" height="52" rx="5" fill="#fffaf0" stroke-width="3"/>
+      <path d="M646 118l36 28 36-28" fill="#e1edf4" stroke-width="3"/>
+      <circle cx="682" cy="146" r="7" fill="#46718c" stroke-width="2.5"/>
+    </g>
+
+    <g fill="#d89624" stroke="#2c2016" stroke-width="2.5">
+      <rect x="198" y="294" width="10" height="10"/>
+      <rect x="588" y="298" width="10" height="10" fill="#b8522e"/>
+      <rect x="394" y="256" width="10" height="10" fill="#52853c"/>
+    </g>
+  </g>
+</svg>
